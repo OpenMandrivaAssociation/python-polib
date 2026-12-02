@@ -1,11 +1,11 @@
 Name:           python-polib
 Version:	1.2.0
-Release:	2
+Release:	3
 Summary:        A library to parse and manage gettext catalogs
 
 Group:          Development/Python
 License:        MIT
-URL:            https://bitbucket.org/izi/polib/
+URL:            https://github.com/izimobil/polib
 Source0:	https://files.pythonhosted.org/packages/source/p/polib/polib-%{version}.tar.gz
 
 BuildArch:      noarch
